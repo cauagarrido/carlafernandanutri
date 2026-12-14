@@ -4,8 +4,7 @@ import PhotoCard from './components/PhotoCard.jsx';
 import Footer from './components/Footer.jsx';
 import useReveal from './hooks/useReveal.js';
 import { areas, brand, photos, questions } from './content.js';
-
-const logo = '/assets/logo-cf-cartao.png';
+import logo from '../assets/logo-cf-cartao.png';
 
 function SectionEyebrow({ children }) { return <p className="eyebrow">{children}</p>; }
 

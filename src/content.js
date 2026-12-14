@@ -1,3 +1,6 @@
+import treinoPhoto from '../assets/carla-instagram-treino.jpg';
+import selfiePhoto from '../assets/carla-instagram-selfie.jpg';
+
 export const brand = {
   name: 'Carla Fernanda',
   instagram: 'https://www.instagram.com/carlafernandanutri/',
@@ -17,6 +20,6 @@ export const questions = [
 ];
 
 export const photos = [
-  { src: '/assets/carla-instagram-treino.jpg', alt: 'Carla Fernanda em um ambiente de treino', href: 'https://www.instagram.com/carlafernandanutri/p/DduecqLnJC0/', variant: 'photo-card--wide' },
-  { src: '/assets/carla-instagram-selfie.jpg', alt: 'Carla Fernanda em uma selfie', href: 'https://www.instagram.com/carlafernandanutri/p/DgJAv8gGgnV/', variant: 'photo-card--portrait' },
+  { src: treinoPhoto, alt: 'Carla Fernanda em um ambiente de treino', href: 'https://www.instagram.com/carlafernandanutri/p/DduecqLnJC0/', variant: 'photo-card--wide' },
+  { src: selfiePhoto, alt: 'Carla Fernanda em uma selfie', href: 'https://www.instagram.com/carlafernandanutri/p/DgJAv8gGgnV/', variant: 'photo-card--portrait' },
 ];
