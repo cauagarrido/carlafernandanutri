@@ -1,0 +1,24 @@
+# Dependências
+node_modules/
+
+# Builds e artefatos gerados
+dist/
+coverage/
+
+# Arquivos locais e temporários
+.env
+.env.*
+!.env.example
+*.log
+*.tmp
+*.temp
+
+# Sistema operacional e editores
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# Pacotes exportados/arquivos de entrega
+*.zip
