@@ -110,3 +110,4 @@ body{font-size:18px;line-height:1.7}
 .hero-seal{right:8%;bottom:28px}
 .visual-note{top:24px;right:24px}
 @media(max-width:680px){.hero-seal{right:12px;bottom:24px}.visual-note{top:12px;right:12px}}
+body{background-color:var(--paper);background-image:linear-gradient(rgba(246,240,228,.88),rgba(246,240,228,.88)),url('../assets/background-nutricao.png');background-position:center top;background-size:cover;background-attachment:fixed}
